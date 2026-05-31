@@ -100,4 +100,6 @@ section > p {
   font-size: 1.6em;
   background-color: #161619;
   padding: 1em;
+  border-bottom-left-radius: .3em;
+  border-bottom-right-radius: .3em;
 }
